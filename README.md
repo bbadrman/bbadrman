@@ -7,14 +7,12 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/badr-bechtioui/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:bbechtioui@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://bbadrman.github.io/portfolio_static/"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://badr-bechtioui.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://stackoverflow.com/users/13907446/badr-bechtioui"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
   <a href="https://www.youtube.com/@badr-dev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
 ---
-
-<img align="right" src="https://github.com/bbadrman.png" width="160" style="border-radius:50%" alt="Badr BECHTIOUI" />
 
 ## 👋 À propos
 
@@ -72,22 +70,5 @@ Je conçois et fais évoluer des applications métier en **Symfony** et **Larave
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![PhpStorm](https://img.shields.io/badge/PhpStorm-000000?style=flat-square&logo=phpstorm&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-
----
-
-## 📊 Statistiques GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bbadrman&show_icons=true&locale=fr&hide_border=true&theme=tokyonight" alt="Statistiques GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=bbadrman&layout=compact&locale=fr&hide_border=true&theme=tokyonight" alt="Langages les plus utilisés" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=bbadrman&locale=fr&hide_border=true&theme=tokyonight" alt="Série de contributions" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=bbadrman&label=Vues%20du%20profil&color=6c63ff&style=flat" alt="Vues du profil" />
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6c63ff,100:1a1a2e&height=100&section=footer" width="100%" alt="" />
